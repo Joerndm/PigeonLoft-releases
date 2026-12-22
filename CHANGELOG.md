@@ -1,0 +1,117 @@
+# PigeonLoft — What's New / Opdateringsoversigt
+
+A visitor-friendly overview of what each **PigeonLoft** update changes, in **English** and **Dansk** (newest first).
+
+En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk** og **dansk** (nyeste først).
+
+> **Quick links / Hurtige links:** [Download latest Windows installer](https://github.com/Joerndm/PigeonLoft-releases/releases/latest/download/PigeonLoft-Setup.exe) · [All Releases](https://github.com/Joerndm/PigeonLoft-releases/releases) · [Install Guide / Installationsvejledning](README.md)
+
+> *Note / Bemærk:* Public Windows installers (`PigeonLoft-Setup.exe`) are published starting from **`v1.6.6`**. Earlier versions (`v1.4.0`–`v1.6.5`) are listed below as historical milestones so you can see how the app evolved.
+
+---
+
+## At a Glance / Overblik
+
+| Version | Date / Dato | Overview (English) | Overblik (Dansk) | Download / Details |
+| --- | --- | --- | --- | --- |
+| [**v1.6.7**](#v1-6-7) *(Latest / Nyeste)* | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
+| [**v1.6.6**](#v1-6-6) | 2026-12-18 | Public Windows releases repository, SHA-256 verified in-app updater & optional startup update check | Offentlig download-side, SHA-256-verificeret opdatering inde i appen & valgfri opstartstjek | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
+| [**v1.6.5**](#v1-6-5) *(Earlier milestone)* | 2026-12-18 | Pedigree line-breeding shading, clickable ancestors, PNG/B&W export, .pigeon.zip sharing, custom tags, offline calculators & printing polish | Indavlsmarkering og klikbare aner i stamtavle, PNG/S&H-eksport, .pigeon.zip-deling, mærker, offline beregnere & bedre udskrift | [Details](#v1-6-5) |
+| [**v1.5.0**](#v1-5-0) *(Earlier milestone)* | 2026-12-07 | Breeding & clutch lifecycle tracker, Nest Box Cards PDF, multi-select bulk actions & Offline Loft Data Health Check | Avls- og kuldoversigt, Redekasse-kort PDF, massehandlinger & offline datakvalitetstjek | [Details](#v1-5-0) |
+| [**v1.4.0**](#v1-4-0) *(Earlier milestone)* | 2026-12-06 | Offline SQLite storage, native offline map & charts, Ctrl+K search, exact Wright COI, Best Breeders & Season Report PDF | Hurtig offline SQLite-database, offline kort & grafer, Ctrl+K-søgning, præcis COI %, Avlsduer & Sæsonrapport PDF | [Details](#v1-4-0) |
+
+---
+
+<a id="v1-6-7"></a>
+
+## v1.6.7 — 2026-12-21
+
+📦 [**Download v1.6.7 (`PigeonLoft-Setup.exe`)**](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7)
+
+### English
+- **Country field with smart auto-suggest:** Added a dedicated Country field across single, multi, pedigree, and squeaker registration as well as Profile and pedigree slot editing. Country codes are auto-suggested from the ring prefix while preserving manual edits, with club-first lookup for your membership country and an updated Danish club list.
+- **Tags dropdown picker:** Added a quick dropdown menu (`▾`) for selecting existing custom tags when editing a pigeon profile or pedigree slot.
+- **Duplicate pigeon detection, merge & delete:** The offline Data Health Check now detects likely duplicate rings (such as letter vs. numeric federation prefixes with the same year and serial) and opens a guided merge/delete dialog that safely combines pedigrees, pairs, race results, training, health records, comments, photos, and documents after creating an automatic backup.
+- **Translations & UI polish:** Synchronized and refined text across all 6 supported languages (Danish, English, German, Dutch, Swedish, and Norwegian), fixed Danish wording typos, and removed outdated help notes.
+
+### Dansk
+- **Landefelt med automatisk forslag:** Nyt landefelt ved enkelt-, fler-, stamtavle- og ungeregistrering samt på profilen og i stamtavle-editoren. Landet foreslås automatisk ud fra ringpræfikset (med foreningsnumre tjekket først for dit medlemsland og en opdateret dansk foreningsliste), mens manuelle rettelser bevares.
+- **Rullemenu til mærker:** Ny hurtigvalg-menu (`▾`) til at vælge eksisterende mærker/tags på profilsiden og i stamtavle-editoren.
+- **Find, flet eller slet dubletduer:** Det indbyggede datakvalitetstjek opdager nu sandsynlige dubletter (fx bogstav- vs. talpræfiks med samme årgang og løbenummer) og åbner en ny dialog, hvor du efter automatisk sikkerhedskopi kan flette stamtavler, par, resultater, træning, helbred, noter, billeder og dokumenter eller slette dubletter.
+- **Gennemgang af oversættelser og tekster:** Alle 6 sprog (dansk, engelsk, tysk, hollandsk, svensk og norsk) er synkroniseret, danske stavefejl er rettet, og hjælpetekster er opdateret.
+
+<a id="v1-6-6"></a>
+
+## v1.6.6 — 2026-12-18
+
+📦 [**Download v1.6.6 (`PigeonLoft-Setup.exe`)**](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6)
+
+### English
+- **Built-in verified Windows updater:** Check for new versions under **Settings → Data → Check for updates** and download & launch the official Windows installer directly from inside PigeonLoft, with mandatory automatic SHA-256 checksum verification before installation starts.
+- **Optional update check on startup:** Added an opt-in **Automatically check for updates on startup** toggle in Settings (disabled by default and always skipped in Offline Mode).
+- **Public Windows download hub:** Official installers (`PigeonLoft-Setup.exe`) and SHA-256 checksums are now published cleanly on the public `PigeonLoft-releases` page alongside step-by-step English and Danish install guides.
+
+### Dansk
+- **Indbygget sikker opdatering:** Søg efter nye versioner under **Indstillinger → Data → Søg efter opdateringer**, og hent og start det officielle Windows-installationsprogram direkte inde fra PigeonLoft — inkl. automatisk kontrol af SHA-256-tjeksum, før opdateringen køres.
+- **Valgfrit opdateringstjek ved opstart:** Nyt tilvalg **Søg automatisk efter opdateringer ved opstart** i Indstillinger (slået fra som standard og springes altid over i offlinetilstand).
+- **Offentlig Windows-downloadside:** Officielle installationsfiler (`PigeonLoft-Setup.exe`) og SHA-256-tjeksummer udgives nu samlet på den offentlige `PigeonLoft-releases`-side med dansk og engelsk installationsvejledning.
+
+<a id="v1-6-5"></a>
+
+## v1.6.5 — 2026-12-18 *(Earlier milestone / Tidligere milepæl)*
+
+*Included in [`v1.6.7`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+
+### English
+- **Line-breeding shading & clickable pedigrees:** Repeated ancestors in a pedigree are automatically highlighted with soft pastel colours, count badges (`[×2]`), and a compact legend. Clicking any ancestor opens its profile directly, and clicking an empty slot opens the pedigree editor.
+- **PNG/JPG export, "For Sale" banner & B&W ink-saver mode:** Save crisp 200 DPI pedigree images for easy sharing, add an optional *For Sale* banner with price/contact info, switch to Black & White ink-saver printing, or print directly from the Pedigree and Siblings dialogs.
+- **Shareable `.pigeon.zip` exchange bundles:** Export a single pigeon together with its ancestry, photos, documents, race results, and comments as a portable `.pigeon.zip` file — and import into another loft with automatic backup and conflict review.
+- **Custom pigeon tags:** Add custom tags/labels on profiles, apply them in bulk via Bulk Actions, filter by tag on Årgang and Slagliste, and find tagged birds instantly with `Ctrl+K`.
+- **Offline Calculators Hub & PDF pedigree import:** Added 4 offline calculators (**Velocity**, **Expected Arrival ETA**, **Breeding Calendar**, and **Water / Dosage Helper**) plus an offline **Import PDF / text** assistant on Pedigree Registration.
+- **Media, comments & plumage polish:** Unified per-pigeon `documents/<ring-id>/` storage (showing photos inside the Documents dialog), preserved multi-line comment formatting when printing, added inline edit/save (`✎` / `💾`) comment buttons, added `In pedigree` and `Unknown` statuses, added colour-coded status badges on the Siblings view, and standardized plumage colour suggestions with 1-click cleanup.
+
+### Dansk
+- **Indavlsmarkering og klikbare aner i stamtavlen:** Gentagne aner fremhæves automatisk med afdæmpede pastelfarver, tællermærker (`[×2]`) og en kompakt signaturforklaring. Klik på en due i stamtavlen for at åbne dens profil, eller på et tomt felt for at redigere stamtavlen.
+- **PNG/JPG-eksport, "Til salg"-banner & sort/hvid blæksparer:** Gem skarpe stamtavlebilleder i 200 DPI til nem deling, tilføj valgfrit *"Til salg"*-banner med pris/kontakt, vælg sort/hvid blæksparer-udskrift, eller udskriv direkte fra Stamtavle og Søskende.
+- **Delbare `.pigeon.zip`-pakker:** Eksportér en enkelt due inkl. stamtavle, billeder, dokumenter, resultater og noter som en samlet `.pigeon.zip`-fil — og importér sikkert i et andet dueslag med automatisk sikkerhedskopi og konfliktvindue.
+- **Brugerdefinerede mærker (tags):** Tilføj egne mærker på profilen, tildel eller fjern dem samlet via massehandlinger, filtrér på mærker på Årgang og Slagliste, og søg på dem med `Ctrl+K`.
+- **Offline beregnere & PDF-stamtavleimport:** Fire indbyggede offline beregnere (**Hastighed**, **Forventet ankomst**, **Avlskalender** og **Vand-/doseringshjælper**) samt en offline **Importér PDF / tekst**-assistent på stamtavleregistreringen.
+- **Medier, noter & fjerfarver:** Samlet mappe pr. due (`documents/<ring-id>/`) med billedvisning i dokumentvinduet, bevarede linjeskift ved udskrift af noter, pen/gem-ikoner (`✎` / `💾`) ved redigering af noter, nye statusser (`I stamtavle` og `Ukendt`), farvekodet status på søskendevisningen samt standardiserede fjerfarver med 1-klik oprydning.
+
+<a id="v1-5-0"></a>
+
+## v1.5.0 — 2026-12-07 *(Earlier milestone / Tidligere milepæl)*
+
+*Included in [`v1.6.7`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+
+### English
+- **Breeding & clutch lifecycle tracker:** Organize breeding pairs by season and nest box number, auto-detect pairs from youngsters, log rounds (*Eggs laid today*, *Hatched today*), configure Hatch / Ringing / Weaning day offsets in Settings (defaults `18 / 7 / 26`), automatically add calendar reminders, and register squeakers in 1 click with parents pre-filled.
+- **4-up A6 Nest Box Cards PDF:** Generate printable A4 sheets with 4 crisp A6 nest box cards (including cut guides, nest box number, cock/hen details, exact Wright COI %, 4-round breeding log, and notes lines).
+- **Multi-select Bulk Actions:** Select multiple birds (`Ctrl`-click / `Shift`-click / `Ctrl+A`) on **Årgang** and **Slagliste** to move loft sections, log a shared health event, archive/restore, or export/print selected birds in one step.
+- **Offline Loft Data Health Check:** Scan your loft database offline for pedigree cycles, parent sex mismatches, missing birth years/genders, duplicate rings, broken photo/document links, invalid pairs, and inconsistent race placements — with double-click navigation and safe 1-click auto-fixes backed by an automatic snapshot ZIP.
+
+### Dansk
+- **Avls- og kuldoversigt:** Organisér avlspar efter sæson og redekasse-nr., find automatisk par ud fra registrerede unger, registrér kuld (*Æg lagt i dag*, *Klækket i dag*), tilpas dage til klækning/ringmærkning/fravænning i Indstillinger (standard `18 / 7 / 26`), opret automatiske påmindelser i kalenderen, og registrér unger med 1 klik og forudfyldte forældre.
+- **Redekasse-kort PDF (4× A6 pr. side):** Udskriv skarpe A4-ark med 4 A6-redekassekort inkl. klippelinjer, redekassenummer, han/hun-oplysninger, præcis Wright-indavlsprocent (COI %), 4 kuldrækker og notelinjer.
+- **Massehandlinger med flervalg:** Markér flere duer ad gangen (`Ctrl`-klik / `Shift`-klik / `Ctrl+A`) på **Årgang** og **Slagliste** for at flytte dueslag, oprette en fælles helbredshændelse, arkivere/gendanne eller eksportere/udskrive de valgte duer.
+- **Offline datakvalitetstjek:** Gennemgå databasen helt offline for stamtavle-sløjfer, forkert forældrekøn, manglende årgang/køn, dublet-ringnumre, manglende billed-/dokumentfiler, ugyldige par og ulogiske placeringer — med dobbeltklik direkte til duen og sikker 1-klik rettelse efter automatisk sikkerhedskopi.
+
+<a id="v1-4-0"></a>
+
+## v1.4.0 — 2026-12-06 *(Earlier milestone / Tidligere milepæl)*
+
+*Included in [`v1.6.7`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+
+### English
+- **Fast local SQLite storage & Offline Mode:** Upgraded loft storage to local SQLite WAL (`pigeon_loft.db`) with automatic pre-migration backup from JSON, instant `Ctrl+K` full-text search across the entire loft, background snapshot backups, and a dedicated **Offline Mode** toggle guaranteeing zero network calls.
+- **Native offline map & trend charts:** Replaced heavy browser dependencies with a fast native slippy tile map (multiple map layers + offline region tile caching) and native speed/bell-curve/range charts, reducing Windows package size and startup time.
+- **Pedigree polish & exact Wright COI:** Added orthogonal connector lines (`─┤` / `├─`) across all pedigree views and PDFs, exact recursive Wright inbreeding calculation (COI %), and an offline **Suggest best mates** finder.
+- **Best Breeders & Season Report PDF:** Added the offline **Best Breeders** progeny analytics tab under Results plus a multi-section A4 **Season Report PDF** (KPIs, Top 15 Ace, Top 10 Best Breeders, race calendar, and active breeding pairs).
+- **DdB vaccination certificates & Windows installer:** Refined the multi-page DdB Paramyxovirus vaccination certificate PDF layout and introduced the per-user Windows installer (`PigeonLoft-Setup.exe`).
+
+### Dansk
+- **Hurtig lokal SQLite-database & offlinetilstand:** Opgraderet lagring til lokal SQLite (`pigeon_loft.db`) med automatisk sikkerhedskopi ved skift fra JSON, lynhurtig `Ctrl+K`-søgning på tværs af hele dueslaget, sikkerhedskopiering i baggrunden og en tydelig **Offlinetilstand**, der garanterer nul netværkskald.
+- **Indbygget offline kort & grafer:** Udskiftede tunge browserkomponenter med et hurtigt indbygget kort (flere kortlag + lokal lagring af kortfelter til offline brug) og indbyggede hastigheds-/tendensgrafer for markant hurtigere opstart.
+- **Skarpere stamtavler & præcis Wright-COI:** Tilføjede rene forbindelseslinjer (`─┤` / `├─`) på skærm og PDF-stamtavler, nøjagtig rekursiv indavlsberegning (Wright COI %) samt en offline **Foreslå bedste parringer**-funktion.
+- **Avlsduer & Sæsonrapport PDF:** Ny offline **Avlsduer**-fane med afkomsstatistik under Kapflyvninger samt en samlet **Sæsonrapport PDF** (nøgletal, Top 15 Es-duer, Top 10 Avlsduer, kapflyvningskalender og aktive avlspar).
+- **DdB-vaccinationsattester & Windows-installer:** Forbedret layout på flersidede DdB Paramyxovirus-vaccinationsattester samt nyt Windows-installationsprogram (`PigeonLoft-Setup.exe`) uden krav om administratorrettigheder.
