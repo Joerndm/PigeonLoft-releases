@@ -14,13 +14,34 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 | Version | Date / Dato | Overview (English) | Overblik (Dansk) | Download / Details |
 | --- | --- | --- | --- | --- |
-| [**v1.6.7**](#v1-6-7) *(Latest / Nyeste)* | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
+| [**v1.7.0**](#v1-7-0) *(Latest / Nyeste)* | 2026-12-22 | Offline pedigree OCR scanner (PDF & photos), non-freezing Data Health with inline editing, unallocated pigeons default to In pedigree & tavlet plumage colours | Offline stamtavle-OCR (PDF & billeder), datakvalitetstjek uden frys med direkte redigering, duer uden dueslag som I stamtavle & tavlet-farver | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
+| [**v1.6.7**](#v1-6-7) | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
 | [**v1.6.6**](#v1-6-6) | 2026-12-18 | Public Windows releases repository, SHA-256 verified in-app updater & optional startup update check | Offentlig download-side, SHA-256-verificeret opdatering inde i appen & valgfri opstartstjek | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
 | [**v1.6.5**](#v1-6-5) *(Earlier milestone)* | 2026-12-18 | Pedigree line-breeding shading, clickable ancestors, PNG/B&W export, .pigeon.zip sharing, custom tags, offline calculators & printing polish | Indavlsmarkering og klikbare aner i stamtavle, PNG/S&H-eksport, .pigeon.zip-deling, mærker, offline beregnere & bedre udskrift | [Details](#v1-6-5) |
 | [**v1.5.0**](#v1-5-0) *(Earlier milestone)* | 2026-12-07 | Breeding & clutch lifecycle tracker, Nest Box Cards PDF, multi-select bulk actions & Offline Loft Data Health Check | Avls- og kuldoversigt, Redekasse-kort PDF, massehandlinger & offline datakvalitetstjek | [Details](#v1-5-0) |
 | [**v1.4.0**](#v1-4-0) *(Earlier milestone)* | 2026-12-06 | Offline SQLite storage, native offline map & charts, Ctrl+K search, exact Wright COI, Best Breeders & Season Report PDF | Hurtig offline SQLite-database, offline kort & grafer, Ctrl+K-søgning, præcis COI %, Avlsduer & Sæsonrapport PDF | [Details](#v1-4-0) |
 
 ---
+
+<a id="v1-7-0"></a>
+
+## v1.7.0 — 2026-12-22
+
+📦 [**Download v1.7.0 (`PigeonLoft-Setup.exe`)**](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0)
+
+### English
+- **Offline Pedigree OCR & Photo/PDF Scanner:** Under Pedigree Registration, you can now scan digital PDFs, scanned/photographed PDFs, and pedigree images (`.jpg`, `.png`, `.bmp`, `.webp`, `.tif`) completely offline. PigeonLoft maps up to 4 ancestor generations (31 slots) with ring numbers, countries, birth years, genders, plumage colours, and breeders into an editable review table, and pre-selects attaching the pedigree file as a document on the pigeon.
+- **Non-Freezing Loft Data Quality Check with live progress:** Scanning large lofts, creating automatic safety backups, applying safe 1-click fixes, and merging duplicates now run in the background with a live progress bar so Windows never appears frozen, with all issue descriptions translated across all 6 languages.
+- **Inline issue editing directly inside Check Loft Data Quality:** Double-click any finding — or use the explicit **Edit / fix selected…**, **Merge / delete duplicate…**, and **Open in profile / tab** buttons — to fix wrong parent genders, create or link missing parents, set missing genders, resolve pedigree cycles, repair invalid pairs, or fix race placements without leaving the dialog (including **Save & Next** to step through issues quickly).
+- **Unallocated pigeons default to *In pedigree*:** Pigeons without a loft section assigned (such as historical ancestors imported from external programs, backups, or scanned pedigrees) now default to **In pedigree** instead of **Active**, keeping your active loft overview clean while preserving explicit manual status choices. Previously imported lofts can convert existing unallocated active birds in one click via the new *Active without loft* check in Check Loft Data Quality.
+- **Updated plumage colour naming (`ternet` → `tavlet`):** Standard plumage colour options now use *tavlet* terminology (`Blåtavlet`, `Mørktavlet`, `Rødtavlet`, `Tavlet`, `Lystavlet`, `Tavlet broget`, `Tavlet hvidslag`, `Mørktavlet hvidslag`), with safe 1-click conversion for legacy `"ternet"` records in Check Loft Data Quality.
+
+### Dansk
+- **Offline stamtavle-OCR (PDF & billeder):** Under stamtavleregistrering kan du nu indlæse både digitale PDF'er, indscannede/fotograferede PDF'er og billeder af stamtavler (`.jpg`, `.png`, `.bmp`, `.webp`, `.tif`) helt offline. PigeonLoft aflæser op til 4 anegenerationer (31 felter) med ringnumre, land, årgang, køn, fjerfarve og opdrætter i en redigerbar oversigt og vedhæfter som standard stamtavlefilen som dokument på hovedduen.
+- **Datakvalitetstjek uden frys med statuslinje:** Skanning af store dueslag, oprettelse af automatisk sikkerhedskopi, sikker 1-klik rettelse og fletning af dubletter kører nu i baggrunden med en tydelig fremdriftslinje, så Windows ikke ser ud til at fryse, og alle problembeskrivelser vises på det valgte sprog.
+- **Direkte redigering i Datakvalitetstjek:** Dobbeltklik på et fund — eller brug knapperne **Redigér / ret valgt…**, **Flet / slet dublet…** og **Åbn i profil / fane** — for at rette forkert forældrekøn, oprette eller vælge manglende forældre, angive manglende køn, fjerne stamtavle-sløjfer, rette ugyldige par eller korrigere kapflyvningsplaceringer direkte i vinduet (inkl. **Gem og næste** til hurtig gennemgang).
+- **Duer uden dueslag får automatisk status *I stamtavle*:** Duer, som ikke er tildelt et dueslag (fx historiske aner importeret fra andre programmer, sikkerhedskopier eller indscannede stamtavler), får nu automatisk status **I stamtavle** i stedet for **Aktiv**, mens manuelle statusvalg altid bevares. Allerede importerede dueslag kan nemt opdateres med 1 klik via det nye tjek *Aktiv uden dueslag* i Datakvalitetstjek.
+- **Opdaterede fjerfarvenavne (`ternet` → `tavlet`):** Standardlisten for fjerfarver bruger nu *tavlet* (`Blåtavlet`, `Mørktavlet`, `Rødtavlet`, `Tavlet`, `Lystavlet`, `Tavlet broget`, `Tavlet hvidslag`, `Mørktavlet hvidslag`), og ældre `"ternet"`-farver kan opdateres sikkert med 1 klik i Datakvalitetstjek.
 
 <a id="v1-6-7"></a>
 
@@ -60,7 +81,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.6.5 — 2026-12-18 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.6.7`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.0`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Line-breeding shading & clickable pedigrees:** Repeated ancestors in a pedigree are automatically highlighted with soft pastel colours, count badges (`[×2]`), and a compact legend. Clicking any ancestor opens its profile directly, and clicking an empty slot opens the pedigree editor.
@@ -82,7 +103,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.5.0 — 2026-12-07 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.6.7`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.0`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Breeding & clutch lifecycle tracker:** Organize breeding pairs by season and nest box number, auto-detect pairs from youngsters, log rounds (*Eggs laid today*, *Hatched today*), configure Hatch / Ringing / Weaning day offsets in Settings (defaults `18 / 7 / 26`), automatically add calendar reminders, and register squeakers in 1 click with parents pre-filled.
@@ -100,7 +121,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.4.0 — 2026-12-06 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.6.7`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.0`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Fast local SQLite storage & Offline Mode:** Upgraded loft storage to local SQLite WAL (`pigeon_loft.db`) with automatic pre-migration backup from JSON, instant `Ctrl+K` full-text search across the entire loft, background snapshot backups, and a dedicated **Offline Mode** toggle guaranteeing zero network calls.
