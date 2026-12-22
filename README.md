@@ -2,7 +2,7 @@
 
 **PigeonLoft** is an offline-first Windows desktop app for managing racing pigeons (pedigrees, breeding clutches, health and vaccination records, race results, offline maps, and calculators).
 
-> **Choose your language / Vælg sprog:** [English installation guide](#english-installation-guide) · [Dansk installationsvejledning](#dansk-installationsvejledning)
+> **Choose your language / Vælg sprog:** [English installation guide](#english-installation-guide) · [Dansk installationsvejledning](#dansk-installationsvejledning) · [What's New / Opdateringer](CHANGELOG.md)
 
 > **Quick download:** [**Download the latest PigeonLoft-Setup.exe**](https://github.com/Joerndm/PigeonLoft-releases/releases/latest/download/PigeonLoft-Setup.exe) *(Windows 64-bit)*  
 > Or browse the [Releases page](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) to see the version number, release date, and checksum.
@@ -13,6 +13,20 @@
 
 **Requirements:** A 64-bit Windows PC (Windows 10 or Windows 11).  
 **Good to know:** You do **not** need an administrator password, and installing or updating takes about 1 minute. If you are updating from an older version, **all of your pigeons, pedigrees, photos, and results stay safe**.
+
+<!-- RECENT_UPDATES_EN_START -->
+### What's New (Recent Updates)
+
+| Version | Date | Summary | Download / Details |
+| --- | --- | --- | --- |
+| **v1.6.7** *(Latest)* | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
+| **v1.6.6** | 2026-12-18 | Public Windows releases repository, SHA-256 verified in-app updater & optional startup update check | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
+| **v1.6.5** *(Earlier milestone)* | 2026-12-18 | Pedigree line-breeding shading, clickable ancestors, PNG/B&W export, .pigeon.zip sharing, custom tags, offline calculators & printing polish | [Details](CHANGELOG.md#v1-6-5) |
+| **v1.5.0** *(Earlier milestone)* | 2026-12-07 | Breeding & clutch lifecycle tracker, Nest Box Cards PDF, multi-select bulk actions & Offline Loft Data Health Check | [Details](CHANGELOG.md#v1-5-0) |
+| **v1.4.0** *(Earlier milestone)* | 2026-12-06 | Offline SQLite storage, native offline map & charts, Ctrl+K search, exact Wright COI, Best Breeders & Season Report PDF | [Details](CHANGELOG.md#v1-4-0) |
+
+See the full English & Danish update history in [**CHANGELOG.md**](CHANGELOG.md).
+<!-- RECENT_UPDATES_EN_END -->
 
 ### Step 1: Download the installer
 
@@ -136,6 +150,20 @@ Both 64-character hashes must match identically. *(The built-in updater in `v1.6
 
 **Krav:** En 64-bit Windows-computer (Windows 10 eller Windows 11).  
 **Godt at vide:** Du behøver **ikke** administrator-kodeord, og installationen tager ca. 1 minut. Hvis du opdaterer fra en ældre version, **bliver alle dine duer, stamtavler, billeder og resultater bevaret**. *(Hvis din Windows eller browser står på engelsk, vil knapperne have de engelske navne i guiden ovenfor.)*
+
+<!-- RECENT_UPDATES_DA_START -->
+### Nyt i PigeonLoft (seneste opdateringer)
+
+| Version | Dato | Overblik | Hent / Detaljer |
+| --- | --- | --- | --- |
+| **v1.6.7** *(Nyeste)* | 2026-12-21 | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
+| **v1.6.6** | 2026-12-18 | Offentlig download-side, SHA-256-verificeret opdatering inde i appen & valgfri opstartstjek | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
+| **v1.6.5** *(Tidligere milepæl)* | 2026-12-18 | Indavlsmarkering og klikbare aner i stamtavle, PNG/S&H-eksport, .pigeon.zip-deling, mærker, offline beregnere & bedre udskrift | [Detaljer](CHANGELOG.md#v1-6-5) |
+| **v1.5.0** *(Tidligere milepæl)* | 2026-12-07 | Avls- og kuldoversigt, Redekasse-kort PDF, massehandlinger & offline datakvalitetstjek | [Detaljer](CHANGELOG.md#v1-5-0) |
+| **v1.4.0** *(Tidligere milepæl)* | 2026-12-06 | Hurtig offline SQLite-database, offline kort & grafer, Ctrl+K-søgning, præcis COI %, Avlsduer & Sæsonrapport PDF | [Detaljer](CHANGELOG.md#v1-4-0) |
+
+Se hele opdateringsoversigten på dansk og engelsk i [**CHANGELOG.md**](CHANGELOG.md).
+<!-- RECENT_UPDATES_DA_END -->
 
 ### Trin 1: Hent installationsfilen
 
