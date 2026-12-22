@@ -19,11 +19,11 @@
 
 | Version | Date | Summary | Download / Details |
 | --- | --- | --- | --- |
-| **v1.6.7** *(Latest)* | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
+| **v1.7.0** *(Latest)* | 2026-12-22 | Offline pedigree OCR scanner (PDF & photos), non-freezing Data Health with inline editing, unallocated pigeons default to In pedigree & tavlet plumage colours | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
+| **v1.6.7** | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
 | **v1.6.6** | 2026-12-18 | Public Windows releases repository, SHA-256 verified in-app updater & optional startup update check | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
 | **v1.6.5** *(Earlier milestone)* | 2026-12-18 | Pedigree line-breeding shading, clickable ancestors, PNG/B&W export, .pigeon.zip sharing, custom tags, offline calculators & printing polish | [Details](CHANGELOG.md#v1-6-5) |
 | **v1.5.0** *(Earlier milestone)* | 2026-12-07 | Breeding & clutch lifecycle tracker, Nest Box Cards PDF, multi-select bulk actions & Offline Loft Data Health Check | [Details](CHANGELOG.md#v1-5-0) |
-| **v1.4.0** *(Earlier milestone)* | 2026-12-06 | Offline SQLite storage, native offline map & charts, Ctrl+K search, exact Wright COI, Best Breeders & Season Report PDF | [Details](CHANGELOG.md#v1-4-0) |
 
 See the full English & Danish update history in [**CHANGELOG.md**](CHANGELOG.md).
 <!-- RECENT_UPDATES_EN_END -->
@@ -156,11 +156,11 @@ Both 64-character hashes must match identically. *(The built-in updater in `v1.6
 
 | Version | Dato | Overblik | Hent / Detaljer |
 | --- | --- | --- | --- |
-| **v1.6.7** *(Nyeste)* | 2026-12-21 | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
+| **v1.7.0** *(Nyeste)* | 2026-12-22 | Offline stamtavle-OCR (PDF & billeder), datakvalitetstjek uden frys med direkte redigering, duer uden dueslag som I stamtavle & tavlet-farver | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
+| **v1.6.7** | 2026-12-21 | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
 | **v1.6.6** | 2026-12-18 | Offentlig download-side, SHA-256-verificeret opdatering inde i appen & valgfri opstartstjek | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
 | **v1.6.5** *(Tidligere milepæl)* | 2026-12-18 | Indavlsmarkering og klikbare aner i stamtavle, PNG/S&H-eksport, .pigeon.zip-deling, mærker, offline beregnere & bedre udskrift | [Detaljer](CHANGELOG.md#v1-6-5) |
 | **v1.5.0** *(Tidligere milepæl)* | 2026-12-07 | Avls- og kuldoversigt, Redekasse-kort PDF, massehandlinger & offline datakvalitetstjek | [Detaljer](CHANGELOG.md#v1-5-0) |
-| **v1.4.0** *(Tidligere milepæl)* | 2026-12-06 | Hurtig offline SQLite-database, offline kort & grafer, Ctrl+K-søgning, præcis COI %, Avlsduer & Sæsonrapport PDF | [Detaljer](CHANGELOG.md#v1-4-0) |
 
 Se hele opdateringsoversigten på dansk og engelsk i [**CHANGELOG.md**](CHANGELOG.md).
 <!-- RECENT_UPDATES_DA_END -->
