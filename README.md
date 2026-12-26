@@ -19,11 +19,11 @@
 
 | Version | Date | Summary | Download / Details |
 | --- | --- | --- | --- |
-| **v1.7.1** *(Latest)* | 2026-12-22 | Customizable Pedigree settings (race/health columns, generations & photo placement), full-width Siblings & connected Offspring tree, and race result edit/delete fixes | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
+| **v1.7.2** *(Latest)* | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
+| **v1.7.1** | 2026-12-22 | Customizable Pedigree settings (race/health columns, generations & photo placement), full-width Siblings & connected Offspring tree, and race result edit/delete fixes | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
 | **v1.7.0** | 2026-12-22 | Offline pedigree OCR scanner (PDF & photos), non-freezing Data Health with inline editing, unallocated pigeons default to In pedigree & tavlet plumage colours | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
 | **v1.6.7** | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
 | **v1.6.6** | 2026-12-18 | Public Windows releases repository, SHA-256 verified in-app updater & optional startup update check | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
-| **v1.6.5** *(Earlier milestone)* | 2026-12-18 | Pedigree line-breeding shading, clickable ancestors, PNG/B&W export, .pigeon.zip sharing, custom tags, offline calculators & printing polish | [Details](CHANGELOG.md#v1-6-5) |
 
 See the full English & Danish update history in [**CHANGELOG.md**](CHANGELOG.md).
 <!-- RECENT_UPDATES_EN_END -->
@@ -156,11 +156,11 @@ Both 64-character hashes must match identically. *(The built-in updater in `v1.6
 
 | Version | Dato | Overblik | Hent / Detaljer |
 | --- | --- | --- | --- |
-| **v1.7.1** *(Nyeste)* | 2026-12-22 | Tilpasning af stamtavler i Indstillinger (løbs-/sundhedsdata, generationer & fotoplacering), fuldbredde Søskende & forbundet Afkomstræ samt rettelser til resultatredigering | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
+| **v1.7.2** *(Nyeste)* | 2026-12-25 | Kortbaseret Enkel-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
+| **v1.7.1** | 2026-12-22 | Tilpasning af stamtavler i Indstillinger (løbs-/sundhedsdata, generationer & fotoplacering), fuldbredde Søskende & forbundet Afkomstræ samt rettelser til resultatredigering | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
 | **v1.7.0** | 2026-12-22 | Offline stamtavle-OCR (PDF & billeder), datakvalitetstjek uden frys med direkte redigering, duer uden dueslag som I stamtavle & tavlet-farver | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
 | **v1.6.7** | 2026-12-21 | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
 | **v1.6.6** | 2026-12-18 | Offentlig download-side, SHA-256-verificeret opdatering inde i appen & valgfri opstartstjek | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
-| **v1.6.5** *(Tidligere milepæl)* | 2026-12-18 | Indavlsmarkering og klikbare aner i stamtavle, PNG/S&H-eksport, .pigeon.zip-deling, mærker, offline beregnere & bedre udskrift | [Detaljer](CHANGELOG.md#v1-6-5) |
 
 Se hele opdateringsoversigten på dansk og engelsk i [**CHANGELOG.md**](CHANGELOG.md).
 <!-- RECENT_UPDATES_DA_END -->
