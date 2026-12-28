@@ -19,11 +19,11 @@
 
 | Version | Date | Summary | Download / Details |
 | --- | --- | --- | --- |
-| **v1.7.2** *(Latest)* | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
+| **v1.7.3** *(Latest)* | 2026-12-27 | Complete 195-club Danish ring registry (active & closed clubs), official 2026 § 33.1 country code standard (901–920), and interactive Country & Club Codes manager in Settings | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3) |
+| **v1.7.2** | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
 | **v1.7.1** | 2026-12-22 | Customizable Pedigree settings (race/health columns, generations & photo placement), full-width Siblings & connected Offspring tree, and race result edit/delete fixes | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
 | **v1.7.0** | 2026-12-22 | Offline pedigree OCR scanner (PDF & photos), non-freezing Data Health with inline editing, unallocated pigeons default to In pedigree & tavlet plumage colours | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
 | **v1.6.7** | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
-| **v1.6.6** | 2026-12-18 | Public Windows releases repository, SHA-256 verified in-app updater & optional startup update check | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
 
 See the full English & Danish update history in [**CHANGELOG.md**](CHANGELOG.md).
 <!-- RECENT_UPDATES_EN_END -->
@@ -156,11 +156,11 @@ Both 64-character hashes must match identically. *(The built-in updater in `v1.6
 
 | Version | Dato | Overblik | Hent / Detaljer |
 | --- | --- | --- | --- |
-| **v1.7.2** *(Nyeste)* | 2026-12-25 | Kortbaseret Enkel-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
+| **v1.7.3** *(Nyeste)* | 2026-12-27 | Komplet dansk foreningsregister med 195 klubber (aktive og nedlagte), officiel 2026-standard for landekoder (§ 33.1, 901–920) og interaktiv styring af lande- og klubkoder i Indstillinger | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3) |
+| **v1.7.2** | 2026-12-25 | Kortbaseret Enkel-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
 | **v1.7.1** | 2026-12-22 | Tilpasning af stamtavler i Indstillinger (løbs-/sundhedsdata, generationer & fotoplacering), fuldbredde Søskende & forbundet Afkomstræ samt rettelser til resultatredigering | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
 | **v1.7.0** | 2026-12-22 | Offline stamtavle-OCR (PDF & billeder), datakvalitetstjek uden frys med direkte redigering, duer uden dueslag som I stamtavle & tavlet-farver | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
 | **v1.6.7** | 2026-12-21 | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
-| **v1.6.6** | 2026-12-18 | Offentlig download-side, SHA-256-verificeret opdatering inde i appen & valgfri opstartstjek | [Udgivelsesnoter & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
 
 Se hele opdateringsoversigten på dansk og engelsk i [**CHANGELOG.md**](CHANGELOG.md).
 <!-- RECENT_UPDATES_DA_END -->
