@@ -14,7 +14,8 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 | Version | Date / Dato | Overview (English) | Overblik (Dansk) | Download / Details |
 | --- | --- | --- | --- | --- |
-| [**v1.7.2**](#v1-7-2) *(Latest / Nyeste)* | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | Kortbaseret Enkel-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
+| [**v1.7.3**](#v1-7-3) *(Latest / Nyeste)* | 2026-12-27 | Complete 195-club Danish ring registry (active & closed clubs), official 2026 § 33.1 country code standard (901–920), and interactive Country & Club Codes manager in Settings | Komplet dansk foreningsregister med 195 klubber (aktive og nedlagte), officiel 2026-standard for landekoder (§ 33.1, 901–920) og interaktiv styring af lande- og klubkoder i Indstillinger | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3) |
+| [**v1.7.2**](#v1-7-2) | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | Kortbaseret Enkel-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
 | [**v1.7.1**](#v1-7-1) | 2026-12-22 | Customizable Pedigree settings (race/health columns, generations & photo placement), full-width Siblings & connected Offspring tree, and race result edit/delete fixes | Tilpasning af stamtavler i Indstillinger (løbs-/sundhedsdata, generationer & fotoplacering), fuldbredde Søskende & forbundet Afkomstræ samt rettelser til resultatredigering | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
 | [**v1.7.0**](#v1-7-0) | 2026-12-22 | Offline pedigree OCR scanner (PDF & photos), non-freezing Data Health with inline editing, unallocated pigeons default to In pedigree & tavlet plumage colours | Offline stamtavle-OCR (PDF & billeder), datakvalitetstjek uden frys med direkte redigering, duer uden dueslag som I stamtavle & tavlet-farver | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
 | [**v1.6.7**](#v1-6-7) | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
@@ -24,6 +25,22 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 | [**v1.4.0**](#v1-4-0) *(Earlier milestone)* | 2026-12-06 | Offline SQLite storage, native offline map & charts, Ctrl+K search, exact Wright COI, Best Breeders & Season Report PDF | Hurtig offline SQLite-database, offline kort & grafer, Ctrl+K-søgning, præcis COI %, Avlsduer & Sæsonrapport PDF | [Details](#v1-4-0) |
 
 ---
+
+<a id="v1-7-3"></a>
+
+## v1.7.3 — 2026-12-27
+
+📦 [**Download v1.7.3 (`PigeonLoft-Setup.exe`)**](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3)
+
+### English
+- **Complete Danish club ring registry (195 codes):** All historical and closed Danish clubs (such as `033` Køge, `032` Odin, `040` Freja, `044` Korsør, `048` Grenen, `203` Sydvestfyn, and `250` Sekretariatet) are now recognized alongside the 63 active clubs so Danish birds are never misclassified as foreign. Closed clubs are used for ring-ID recognition and shown inside the new manager dialog while keeping your **Settings → Club** dropdown focused on active clubs only.
+- **Official 2026 Danish country code standard (§ 33.1):** Foreign 3-digit ring prefixes now follow the official `901`–`920` standard (`901` B, `903` GB, `904` F, `905` NL, `906` I, `907` LU, `908` NO, `909` PL, `910` PT, `913` CH, `914` ES, `915` SE, `916` HU, `918` D, `919` A, `920` other countries) while continuing to recognize legacy ISO-3166 numeric codes and ring aliases without truncating full serial numbers.
+- **Interactive Country & Club Codes manager:** A new button under **Settings → General → Club** opens a two-tab window where you can inspect, search, filter, add, edit (including renaming existing ID numbers), remove, and reset both **Club codes** and **Country codes** directly in the app — saved locally in your loft database with no code edits required.
+
+### Dansk
+- **Komplet dansk foreningsregister (195 koder):** Alle historiske og nedlagte danske foreninger (f.eks. `033` Køge, `032` Odin, `040` Freja, `044` Korsør, `048` Grenen, `203` Sydvestfyn og `250` Sekretariatet) genkendes nu sammen med de 63 aktive foreninger, så danske duer ikke fejlagtigt registreres som udenlandske. Nedlagte foreninger bruges til ring-ID-genkendelse og vises i det nye administrationsvindue, mens dropdown-listen under **Indstillinger → Klub** fortsat kun viser aktive foreninger.
+- **Officiel dansk 2026-standard for landekoder (§ 33.1):** Udenlandske 3-cifrede ringpræfikser følger nu den officielle `901`–`920`-standard (`901` B, `903` GB, `904` F, `905` NL, `906` I, `907` LU, `908` NO, `909` PL, `910` PT, `913` CH, `914` ES, `915` SE, `916` HU, `918` D, `919` A, `920` øvrige lande). Ældre ISO-3166-talkoder og ring-aliaser genkendes fortsat, og fulde løbenumre bevares uden afkortning.
+- **Interaktiv styring af lande- og klubkoder:** En ny knap under **Indstillinger → Generelt → Klub** åbner et vindue med to faner, hvor du kan se, søge, filtrere, tilføje, redigere (inkl. ændre eksisterende ID-numre), fjerne og nulstille både **Klubkoder** og **Landekoder** direkte i appen — gemt lokalt i din dueslagsdatabase uden ændringer i kildekoden.
 
 <a id="v1-7-2"></a>
 
@@ -123,7 +140,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.6.5 — 2026-12-18 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.2`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.3`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Line-breeding shading & clickable pedigrees:** Repeated ancestors in a pedigree are automatically highlighted with soft pastel colours, count badges (`[×2]`), and a compact legend. Clicking any ancestor opens its profile directly, and clicking an empty slot opens the pedigree editor.
@@ -145,7 +162,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.5.0 — 2026-12-07 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.2`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.3`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Breeding & clutch lifecycle tracker:** Organize breeding pairs by season and nest box number, auto-detect pairs from youngsters, log rounds (*Eggs laid today*, *Hatched today*), configure Hatch / Ringing / Weaning day offsets in Settings (defaults `18 / 7 / 26`), automatically add calendar reminders, and register squeakers in 1 click with parents pre-filled.
@@ -163,7 +180,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.4.0 — 2026-12-06 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.2`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.3`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Fast local SQLite storage & Offline Mode:** Upgraded loft storage to local SQLite WAL (`pigeon_loft.db`) with automatic pre-migration backup from JSON, instant `Ctrl+K` full-text search across the entire loft, background snapshot backups, and a dedicated **Offline Mode** toggle guaranteeing zero network calls.
