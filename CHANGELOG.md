@@ -14,17 +14,34 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 | Version | Date / Dato | Overview (English) | Overblik (Dansk) | Download / Details |
 | --- | --- | --- | --- | --- |
-| [**v1.7.3**](#v1-7-3) *(Latest / Nyeste)* | 2026-12-27 | Complete 195-club Danish ring registry (active & closed clubs), official 2026 § 33.1 country code standard (901–920), and interactive Country & Club Codes manager in Settings | Komplet dansk foreningsregister med 195 klubber (aktive og nedlagte), officiel 2026-standard for landekoder (§ 33.1, 901–920) og interaktiv styring af lande- og klubkoder i Indstillinger | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3) |
-| [**v1.7.2**](#v1-7-2) | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | Kortbaseret Enkel-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
+| [**v1.7.4**](#v1-7-4) *(Latest / Nyeste)* | 2026-12-29 | Protect domestic club rings from foreign prefix renames, add 1-click club/country mismatch cleanup in Data Health, and update Danish club registry to 224 codes from the 2026 overview | Beskytter danske klubringe mod udenlandsk omdøbning, tilføjer 1-kliks oprydning af klub-/land-uoverensstemmelse i Datakvalitetstjek og opdaterer dansk foreningsliste til 224 koder fra 2026-oversigten | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.4) |
+| [**v1.7.3**](#v1-7-3) | 2026-12-27 | Complete 195-club Danish ring registry (active & closed clubs), official 2026 § 33.1 country code standard (901–920), and interactive Country & Club Codes manager in Settings | Komplet dansk foreningsregister med 195 klubber (aktive og nedlagte), officiel 2026-standard for landekoder (§ 33.1, 901–920) og interaktiv styring af lande- og klubkoder i Indstillinger | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3) |
+| [**v1.7.2**](#v1-7-2) | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | Kortbaseret Enkelt-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
 | [**v1.7.1**](#v1-7-1) | 2026-12-22 | Customizable Pedigree settings (race/health columns, generations & photo placement), full-width Siblings & connected Offspring tree, and race result edit/delete fixes | Tilpasning af stamtavler i Indstillinger (løbs-/sundhedsdata, generationer & fotoplacering), fuldbredde Søskende & forbundet Afkomstræ samt rettelser til resultatredigering | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
 | [**v1.7.0**](#v1-7-0) | 2026-12-22 | Offline pedigree OCR scanner (PDF & photos), non-freezing Data Health with inline editing, unallocated pigeons default to In pedigree & tavlet plumage colours | Offline stamtavle-OCR (PDF & billeder), datakvalitetstjek uden frys med direkte redigering, duer uden dueslag som I stamtavle & tavlet-farver | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
 | [**v1.6.7**](#v1-6-7) | 2026-12-21 | Country auto-suggest (club-first), tags dropdown, duplicate pigeon merge/delete & translations polish | Automatisk landeforslag (forening først), mærke-menu, flet/slet dubletduer & sproglig gennemgang | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.7) |
-| [**v1.6.6**](#v1-6-6) | 2026-12-18 | Public Windows releases repository, SHA-256 verified in-app updater & optional startup update check | Offentlig download-side, SHA-256-verificeret opdatering inde i appen & valgfri opstartstjek | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
+| [**v1.6.6**](#v1-6-6) | 2026-12-18 | Public Windows releases repository, SHA-256 verified in-app updater & optional startup update check | Offentlig download-side, SHA-256-verificeret opdatering inde i appen & valgfrit opstartstjek | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.6.6) |
 | [**v1.6.5**](#v1-6-5) *(Earlier milestone)* | 2026-12-18 | Pedigree line-breeding shading, clickable ancestors, PNG/B&W export, .pigeon.zip sharing, custom tags, offline calculators & printing polish | Indavlsmarkering og klikbare aner i stamtavle, PNG/S&H-eksport, .pigeon.zip-deling, mærker, offline beregnere & bedre udskrift | [Details](#v1-6-5) |
 | [**v1.5.0**](#v1-5-0) *(Earlier milestone)* | 2026-12-07 | Breeding & clutch lifecycle tracker, Nest Box Cards PDF, multi-select bulk actions & Offline Loft Data Health Check | Avls- og kuldoversigt, Redekasse-kort PDF, massehandlinger & offline datakvalitetstjek | [Details](#v1-5-0) |
 | [**v1.4.0**](#v1-4-0) *(Earlier milestone)* | 2026-12-06 | Offline SQLite storage, native offline map & charts, Ctrl+K search, exact Wright COI, Best Breeders & Season Report PDF | Hurtig offline SQLite-database, offline kort & grafer, Ctrl+K-søgning, præcis COI %, Avlsduer & Sæsonrapport PDF | [Details](#v1-4-0) |
 
 ---
+
+<a id="v1-7-4"></a>
+
+## v1.7.4 — 2026-12-29
+
+📦 [**Download v1.7.4 (`PigeonLoft-Setup.exe`)**](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.4)
+
+### English
+- **Protect domestic club rings in Check Loft Data Quality:** Numeric ring prefixes belonging to your union country's club registry (including closed, special, and custom-added clubs such as `250` Sekretariatet and `033` Køge) are now unconditionally protected from **Foreign ring prefix** rename suggestions — even when existing records still carry an older stored foreign country code.
+- **New Club ID / country mismatch check & 1-click fix:** Check Loft Data Quality now detects domestic club rings whose stored country is foreign. Records affected by legacy numeric code overlaps (such as `250` or `033` previously saved as France, `100` as Bulgaria, or `008`/`039`/`041`) can be safely fixed in one click back to your union country without touching the ring number. Double-clicking any mismatch opens an inline editor where you can either reset the country (default), intentionally keep the bird as foreign and standardize its ring ID, or pick another country.
+- **Updated 2026 Danish club list (224 codes):** Incorporates the updated 2026 DdB overview with **69 active clubs** (adding `015` Bornholm, `026` Fladstrand, `140` Løgumkloster, `157` Top, Hejnsvig, `196` Vrå, and `247` Burgundia to **Settings → Club**) and **155 closed/historical & special codes** (adding 28 historical clubs including `001`, `008`, `039`, `041`, and `248`) for accurate ring recognition and management in **Country & club codes**.
+
+### Dansk
+- **Beskyttelse af danske klubringe i Datakvalitetstjek:** Numeriske ringpræfikser, der tilhører dit landsforbunds foreningsregister (inkl. nedlagte, særlige og brugerdefinerede klubber som `250` Sekretariatet og `033` Køge), foreslås aldrig længere omdøbt under **Udenlandsk ring-præfiks** — heller ikke, hvis eksisterende duer stadig har en ældre udenlandsk landekode gemt.
+- **Ny tjekkategori for Klub-ID / land-uoverensstemmelse med 1-kliks rettelse:** Datakvalitetstjek finder nu danske klubringe, hvor duens gemte land står som udenlandsk. Duer ramt af tidligere landekode-overlap (f.eks. `250` eller `033` gemt som Frankrig, `100` som Bulgarien eller `008`/`039`/`041`) kan rettes sikkert med 1 klik tilbage til Danmark uden at ændre ringnummeret. Dobbeltklik åbner en direkte redigering, hvor du kan rette landet (standard), bevidst beholde duen som udenlandsk og standardisere ringnummeret, eller vælge et andet land.
+- **Opdateret dansk foreningsliste for 2026 (224 koder):** Opdateret efter 2026-oversigten over danske brevdueforeninger med **69 aktive foreninger** (nu inkl. `015` Bornholm, `026` Fladstrand, `140` Løgumkloster, `157` Top, Hejnsvig, `196` Vrå og `247` Burgundia under **Indstillinger → Klub**) og **155 nedlagte/historiske samt særlige koder** (med 28 yderligere nedlagte foreninger, bl.a. `001`, `008`, `039`, `041` og `248`) til sikker ringgenkendelse og redigering under **Lande- og klubkoder**.
 
 <a id="v1-7-3"></a>
 
@@ -39,8 +56,8 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ### Dansk
 - **Komplet dansk foreningsregister (195 koder):** Alle historiske og nedlagte danske foreninger (f.eks. `033` Køge, `032` Odin, `040` Freja, `044` Korsør, `048` Grenen, `203` Sydvestfyn og `250` Sekretariatet) genkendes nu sammen med de 63 aktive foreninger, så danske duer ikke fejlagtigt registreres som udenlandske. Nedlagte foreninger bruges til ring-ID-genkendelse og vises i det nye administrationsvindue, mens dropdown-listen under **Indstillinger → Klub** fortsat kun viser aktive foreninger.
-- **Officiel dansk 2026-standard for landekoder (§ 33.1):** Udenlandske 3-cifrede ringpræfikser følger nu den officielle `901`–`920`-standard (`901` B, `903` GB, `904` F, `905` NL, `906` I, `907` LU, `908` NO, `909` PL, `910` PT, `913` CH, `914` ES, `915` SE, `916` HU, `918` D, `919` A, `920` øvrige lande). Ældre ISO-3166-talkoder og ring-aliaser genkendes fortsat, og fulde løbenumre bevares uden afkortning.
-- **Interaktiv styring af lande- og klubkoder:** En ny knap under **Indstillinger → Generelt → Klub** åbner et vindue med to faner, hvor du kan se, søge, filtrere, tilføje, redigere (inkl. ændre eksisterende ID-numre), fjerne og nulstille både **Klubkoder** og **Landekoder** direkte i appen — gemt lokalt i din dueslagsdatabase uden ændringer i kildekoden.
+- **Officiel dansk 2026-standard for landekoder (§ 33.1):** Udenlandske 3-cifrede ringpræfikser følger nu den officielle `901`–`920`-standard (`901` B, `903` GB, `904` F, `905` NL, `906` I, `907` LU, `908` NO, `909` PL, `910` PT, `913` CH, `914` ES, `915` SE, `916` HU, `918` D, `919` A, `920` øvrige lande). Ældre ISO-3166-talkoder og ringaliaser genkendes fortsat, og fulde løbenumre bevares uden afkortning.
+- **Interaktiv styring af lande- og klubkoder:** En ny knap under **Indstillinger → Generelt → Klub** åbner et vindue med to faner, hvor du kan gennemse, søge i, filtrere, tilføje, redigere (inkl. ændring af eksisterende ID-numre), fjerne og nulstille både **Klubkoder** og **Landekoder** direkte i appen — gemt lokalt i din dueslagsdatabase uden ændringer i kildekoden.
 
 <a id="v1-7-2"></a>
 
@@ -57,12 +74,12 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 - **Foreign country code badges `(NL)` / `(BE)` on pedigrees:** A new **Settings → Pedigree** checkbox (and live export toggle) displays the 2-letter ISO country code in parentheses after the ring ID for pigeons from countries other than your selected union country — shown on both the on-screen Profile pedigree and PDF/image exports.
 
 ### Dansk
-- **Kortbaseret registrering under Enkel & Flere duer:** Fanerne **Enkel** og **Flere duer** bruger nu klikbare duekort i samme stil som stamtavleregistreringen. Klik på et kort for at åbne det fulde redigeringsvindue (ringnummer, land, forældre, farve, mærker, fotos og dokumenter), mens selve lagringen bliver på siden (**Gem due** / **Gem alle**). Under Flere duer vises 5 kort i et 2-kolonners gitter med tilføj/fjern-knapper og dubletkontrol.
+- **Kortbaseret enkelt- og flereregistrering:** Fanerne til enkelt- og flereregistrering (**Enkel** og **Flere duer**) bruger nu klikbare duekort i samme stil som stamtavleregistreringen. Klik på et kort for at åbne det fulde redigeringsvindue (ringnummer, land, forældre, farve, mærker, fotos og dokumenter), mens selve lagringen bliver på siden (**Gem due** / **Gem alle**). Under **Flere duer** vises 5 kort i et 2-kolonners gitter med tilføj-/fjern-knapper og dubletkontrol.
 - **Ny rækkefølge i Indstillinger:** Sektionerne i Indstillinger følger nu en mere overskuelig rækkefølge oppefra og ned: **Generelt → Profilbillede → Stamtavle → Enheder → Vejr → Brevduen.dk / Landsforbund → Data**.
-- **Filtrerede tællere og afgrænset auto-rettelse i Datakvalitetstjek:** Kortene **Fejl**, **Advarsler**, **Info** og **Kan auto-rettes** opdateres nu live ud fra dine aktive filtre for alvorlighed, kategori og auto-rettelse (med værktøjstip der viser filtreret antal af det samlede). **Auto-ret alle sikre** retter nu kun de viste, filtrerede rækker, når et filter er aktivt.
-- **Standardisering af udenlandske ring-præfikser:** Datakvalitetstjek finder udenlandske duer, hvis ringnummer mangler den korrekte 3-cifrede landekode (`901` for Belgien, `905` for Holland og ISO-3166-talkoder for øvrige lande), mens duer fra dit eget landsforbund og danske foreningsnumre altid beskyttes. Uden konflikter kan ringen rettes med 1 klik; ved sammenfald kan du rette direkte i dialogen eller åbne fletning af dubletter.
-- **Forældrefotos i 1. generation på udskrevne stamtavler:** En ny indstilling under **Indstillinger → Stamtavle** (samt afkrydsning i PDF-/billedeksporten) kan vise billeder af far og mor inde i deres stamtavlebokse i 1. generation på udskrifter og PDF/billeder, uden at ændre profilens skærmvisning.
-- **Udenlandsk landekode `(NL)` / `(BE)` på stamtavler:** En ny indstilling under **Indstillinger → Stamtavle** (og i eksportvinduet) viser 2-bogstavs ISO-landekoden i parentes efter ringnummeret for duer fra andre lande end dit valgte landsforbund — både på profilens stamtavle og på PDF/billedeksport.
+- **Filtrerede tællere og afgrænset auto-rettelse i Datakvalitetstjek:** Kortene **Fejl**, **Advarsler**, **Info** og **Kan auto-rettes** opdateres nu live ud fra dine aktive filtre for alvorlighed, kategori og auto-rettelse (med værktøjstip, der viser filtreret antal af det samlede). **Auto-ret alle sikre** retter nu kun de viste, filtrerede rækker, når et filter er aktivt.
+- **Standardisering af udenlandske ringpræfikser:** Datakvalitetstjek finder udenlandske duer, hvis ringnummer mangler den korrekte 3-cifrede landekode (`901` for Belgien, `905` for Holland og ISO-3166-talkoder for øvrige lande), mens duer fra dit eget landsforbund og danske foreningsnumre altid beskyttes. Uden konflikter kan ringen rettes med 1 klik; ved sammenfald kan du rette direkte i dialogen eller åbne fletning af dubletter.
+- **Forældrefotos i 1. generation på udskrevne stamtavler:** En ny indstilling under **Indstillinger → Stamtavle** (samt afkrydsning i PDF-/billedeksporten) kan vise billeder af far og mor inde i deres stamtavlebokse i 1. generation på udskrifter samt i PDF og billeder, uden at ændre profilens skærmvisning.
+- **Udenlandsk landekode `(NL)` / `(BE)` på stamtavler:** En ny indstilling under **Indstillinger → Stamtavle** (og i eksportvinduet) viser ISO-landekoden (2 bogstaver) i parentes efter ringnummeret for duer fra andre lande end dit valgte landsforbund — både på profilens stamtavle og på PDF-/billedeksport.
 
 <a id="v1-7-1"></a>
 
@@ -80,7 +97,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 - **Ny Indstillinger → Stamtavle-sektion:** Vælg præcis hvilke kapflyvningsdata (dato, slipstation, distance, hastighed, kategori, egne-/klub-/sektions-/landsplaceringer, point, præmie-% og detaljer) samt hvilke sundhedskategorier (fx kun vaccinationer eller også skader, sygdom, dyrlæge og noter) der skal med på udskrevne stamtavler, og indstil et fast standardantal generationer (begrænset til kendte aner, så der ikke tilføjes tomme kolonner).
 - **Foto i stamtavleboks & separat fotoside:** Slå et lille billede til direkte under duen inde i selve stamtavleboksen (teksten rykkes op, så oplysninger og foto centreres samlet uden dobbelt billede i toppen) og/eller vælg en separat helside med duens billede som standard eller ved PDF-eksport.
 - **Fuldbredde Søskende & sammenhængende Afkomstræ:** Fjernede den overflødige venstretabel på Søskende- og Afkomssiderne, så det grafiske træ fylder hele bredden med klikbare duekort. Afkom vises nu som et sammenhængende træ fra højre mod venstre med forbindelseslinjer, så man tydeligt ser, hvilket afkom der har avlet næste generation — inkl. generationsvælger og statusfarver (også ved udskrift/PDF).
-- **Rettelser til redigering og sletning af kapflyvningsresultater:** Tilføjede felter til deltagerantal (Egne, Klub, Sektion, Land) direkte i *Rediger resultat*, sikrede at ændringer og sletninger opdaterer både Due-, Sæson-, Es- og Avlsduer-visningerne med det samme, tilføjede sikker tilbagerulning med fejlbesked hvis lagring fejler, samt rettede kolonnesortering.
+- **Rettelser til redigering og sletning af kapflyvningsresultater:** Tilføjede felter til deltagerantal (Egne, Klub, Sektion, Land) direkte i *Redigér resultat*, sikrede, at ændringer og sletninger opdaterer både Due-, Sæson-, Es- og Avlsduer-visningerne med det samme, tilføjede sikker tilbagerulning med fejlbesked, hvis lagring fejler, samt rettede kolonnesortering.
 
 <a id="v1-7-0"></a>
 
@@ -97,7 +114,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ### Dansk
 - **Offline stamtavle-OCR (PDF & billeder):** Under stamtavleregistrering kan du nu indlæse både digitale PDF'er, indscannede/fotograferede PDF'er og billeder af stamtavler (`.jpg`, `.png`, `.bmp`, `.webp`, `.tif`) helt offline. PigeonLoft aflæser op til 4 anegenerationer (31 felter) med ringnumre, land, årgang, køn, fjerfarve og opdrætter i en redigerbar oversigt og vedhæfter som standard stamtavlefilen som dokument på hovedduen.
-- **Datakvalitetstjek uden frys med statuslinje:** Skanning af store dueslag, oprettelse af automatisk sikkerhedskopi, sikker 1-klik rettelse og fletning af dubletter kører nu i baggrunden med en tydelig fremdriftslinje, så Windows ikke ser ud til at fryse, og alle problembeskrivelser vises på det valgte sprog.
+- **Datakvalitetstjek uden frys med statuslinje:** Scanning af store dueslag, oprettelse af automatisk sikkerhedskopi, sikker 1-kliks rettelse og fletning af dubletter kører nu i baggrunden med en tydelig fremdriftslinje, så Windows ikke ser ud til at fryse, og alle problembeskrivelser vises på det valgte sprog.
 - **Direkte redigering i Datakvalitetstjek:** Dobbeltklik på et fund — eller brug knapperne **Redigér / ret valgt…**, **Flet / slet dublet…** og **Åbn i profil / fane** — for at rette forkert forældrekøn, oprette eller vælge manglende forældre, angive manglende køn, fjerne stamtavle-sløjfer, rette ugyldige par eller korrigere kapflyvningsplaceringer direkte i vinduet (inkl. **Gem og næste** til hurtig gennemgang).
 - **Duer uden dueslag får automatisk status *I stamtavle*:** Duer, som ikke er tildelt et dueslag (fx historiske aner importeret fra andre programmer, sikkerhedskopier eller indscannede stamtavler), får nu automatisk status **I stamtavle** i stedet for **Aktiv**, mens manuelle statusvalg altid bevares. Allerede importerede dueslag kan nemt opdateres med 1 klik via det nye tjek *Aktiv uden dueslag* i Datakvalitetstjek.
 - **Opdaterede fjerfarvenavne (`ternet` → `tavlet`):** Standardlisten for fjerfarver bruger nu *tavlet* (`Blåtavlet`, `Mørktavlet`, `Rødtavlet`, `Tavlet`, `Lystavlet`, `Tavlet broget`, `Tavlet hvidslag`, `Mørktavlet hvidslag`), og ældre `"ternet"`-farver kan opdateres sikkert med 1 klik i Datakvalitetstjek.
@@ -140,7 +157,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.6.5 — 2026-12-18 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.3`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.4`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Line-breeding shading & clickable pedigrees:** Repeated ancestors in a pedigree are automatically highlighted with soft pastel colours, count badges (`[×2]`), and a compact legend. Clicking any ancestor opens its profile directly, and clicking an empty slot opens the pedigree editor.
@@ -156,13 +173,13 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 - **Delbare `.pigeon.zip`-pakker:** Eksportér en enkelt due inkl. stamtavle, billeder, dokumenter, resultater og noter som en samlet `.pigeon.zip`-fil — og importér sikkert i et andet dueslag med automatisk sikkerhedskopi og konfliktvindue.
 - **Brugerdefinerede mærker (tags):** Tilføj egne mærker på profilen, tildel eller fjern dem samlet via massehandlinger, filtrér på mærker på Årgang og Slagliste, og søg på dem med `Ctrl+K`.
 - **Offline beregnere & PDF-stamtavleimport:** Fire indbyggede offline beregnere (**Hastighed**, **Forventet ankomst**, **Avlskalender** og **Vand-/doseringshjælper**) samt en offline **Importér PDF / tekst**-assistent på stamtavleregistreringen.
-- **Medier, noter & fjerfarver:** Samlet mappe pr. due (`documents/<ring-id>/`) med billedvisning i dokumentvinduet, bevarede linjeskift ved udskrift af noter, pen/gem-ikoner (`✎` / `💾`) ved redigering af noter, nye statusser (`I stamtavle` og `Ukendt`), farvekodet status på søskendevisningen samt standardiserede fjerfarver med 1-klik oprydning.
+- **Medier, noter & fjerfarver:** Samlet mappe pr. due (`documents/<ring-id>/`) med billedvisning i dokumentvinduet, bevarede linjeskift ved udskrift af noter, pen/gem-ikoner (`✎` / `💾`) ved redigering af noter, nye statusser (`I stamtavle` og `Ukendt`), farvekodet status på søskendevisningen samt standardiserede fjerfarver med 1-kliks oprydning.
 
 <a id="v1-5-0"></a>
 
 ## v1.5.0 — 2026-12-07 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.3`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.4`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Breeding & clutch lifecycle tracker:** Organize breeding pairs by season and nest box number, auto-detect pairs from youngsters, log rounds (*Eggs laid today*, *Hatched today*), configure Hatch / Ringing / Weaning day offsets in Settings (defaults `18 / 7 / 26`), automatically add calendar reminders, and register squeakers in 1 click with parents pre-filled.
@@ -174,13 +191,13 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 - **Avls- og kuldoversigt:** Organisér avlspar efter sæson og redekasse-nr., find automatisk par ud fra registrerede unger, registrér kuld (*Æg lagt i dag*, *Klækket i dag*), tilpas dage til klækning/ringmærkning/fravænning i Indstillinger (standard `18 / 7 / 26`), opret automatiske påmindelser i kalenderen, og registrér unger med 1 klik og forudfyldte forældre.
 - **Redekasse-kort PDF (4× A6 pr. side):** Udskriv skarpe A4-ark med 4 A6-redekassekort inkl. klippelinjer, redekassenummer, han/hun-oplysninger, præcis Wright-indavlsprocent (COI %), 4 kuldrækker og notelinjer.
 - **Massehandlinger med flervalg:** Markér flere duer ad gangen (`Ctrl`-klik / `Shift`-klik / `Ctrl+A`) på **Årgang** og **Slagliste** for at flytte dueslag, oprette en fælles helbredshændelse, arkivere/gendanne eller eksportere/udskrive de valgte duer.
-- **Offline datakvalitetstjek:** Gennemgå databasen helt offline for stamtavle-sløjfer, forkert forældrekøn, manglende årgang/køn, dublet-ringnumre, manglende billed-/dokumentfiler, ugyldige par og ulogiske placeringer — med dobbeltklik direkte til duen og sikker 1-klik rettelse efter automatisk sikkerhedskopi.
+- **Offline datakvalitetstjek:** Gennemgå databasen helt offline for stamtavle-sløjfer, forkert forældrekøn, manglende årgang/køn, dublet-ringnumre, manglende billed-/dokumentfiler, ugyldige par og ulogiske placeringer — med dobbeltklik direkte til duen og sikker 1-kliks rettelse efter automatisk sikkerhedskopi.
 
 <a id="v1-4-0"></a>
 
 ## v1.4.0 — 2026-12-06 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.3`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.4`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Fast local SQLite storage & Offline Mode:** Upgraded loft storage to local SQLite WAL (`pigeon_loft.db`) with automatic pre-migration backup from JSON, instant `Ctrl+K` full-text search across the entire loft, background snapshot backups, and a dedicated **Offline Mode** toggle guaranteeing zero network calls.
@@ -194,4 +211,4 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 - **Indbygget offline kort & grafer:** Udskiftede tunge browserkomponenter med et hurtigt indbygget kort (flere kortlag + lokal lagring af kortfelter til offline brug) og indbyggede hastigheds-/tendensgrafer for markant hurtigere opstart.
 - **Skarpere stamtavler & præcis Wright-COI:** Tilføjede rene forbindelseslinjer (`─┤` / `├─`) på skærm og PDF-stamtavler, nøjagtig rekursiv indavlsberegning (Wright COI %) samt en offline **Foreslå bedste parringer**-funktion.
 - **Avlsduer & Sæsonrapport PDF:** Ny offline **Avlsduer**-fane med afkomsstatistik under Kapflyvninger samt en samlet **Sæsonrapport PDF** (nøgletal, Top 15 Es-duer, Top 10 Avlsduer, kapflyvningskalender og aktive avlspar).
-- **DdB-vaccinationsattester & Windows-installer:** Forbedret layout på flersidede DdB Paramyxovirus-vaccinationsattester samt nyt Windows-installationsprogram (`PigeonLoft-Setup.exe`) uden krav om administratorrettigheder.
+- **DdB-vaccinationsattester & Windows-installationsprogram:** Forbedret layout på flersidede DdB Paramyxovirus-vaccinationsattester samt nyt Windows-installationsprogram (`PigeonLoft-Setup.exe`) uden krav om administratorrettigheder.
