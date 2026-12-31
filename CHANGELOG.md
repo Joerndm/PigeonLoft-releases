@@ -14,7 +14,8 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 | Version | Date / Dato | Overview (English) | Overblik (Dansk) | Download / Details |
 | --- | --- | --- | --- | --- |
-| [**v1.7.4**](#v1-7-4) *(Latest / Nyeste)* | 2026-12-29 | Protect domestic club rings from foreign prefix renames, add 1-click club/country mismatch cleanup in Data Health, and update Danish club registry to 224 codes from the 2026 overview | Beskytter danske klubringe mod udenlandsk omdøbning, tilføjer 1-kliks oprydning af klub-/land-uoverensstemmelse i Datakvalitetstjek og opdaterer dansk foreningsliste til 224 koder fra 2026-oversigten | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.4) |
+| [**v1.7.5**](#v1-7-5) *(Latest / Nyeste)* | 2026-12-31 | Choose vaccination form ring sort order (last 4 digits, full ID, birth year, or domestic clubs & countries) and shorten foreign rings to DdB 9-digit CCC-YY-SSSS format | Valgfri sortering på vaccinationsskemaet (sidste 4 cifre, fuldt ringnummer, fødselsår eller land og klub) samt forkortelse af udenlandske ringnumre til DdB-format (CCC-ÅÅ-SSSS) | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.5) |
+| [**v1.7.4**](#v1-7-4) | 2026-12-29 | Protect domestic club rings from foreign prefix renames, add 1-click club/country mismatch cleanup in Data Health, and update Danish club registry to 224 codes from the 2026 overview | Beskytter danske klubringe mod udenlandsk omdøbning, tilføjer 1-kliks oprydning af klub-/land-uoverensstemmelse i Datakvalitetstjek og opdaterer dansk foreningsliste til 224 koder fra 2026-oversigten | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.4) |
 | [**v1.7.3**](#v1-7-3) | 2026-12-27 | Complete 195-club Danish ring registry (active & closed clubs), official 2026 § 33.1 country code standard (901–920), and interactive Country & Club Codes manager in Settings | Komplet dansk foreningsregister med 195 klubber (aktive og nedlagte), officiel 2026-standard for landekoder (§ 33.1, 901–920) og interaktiv styring af lande- og klubkoder i Indstillinger | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3) |
 | [**v1.7.2**](#v1-7-2) | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | Kortbaseret Enkelt-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
 | [**v1.7.1**](#v1-7-1) | 2026-12-22 | Customizable Pedigree settings (race/health columns, generations & photo placement), full-width Siblings & connected Offspring tree, and race result edit/delete fixes | Tilpasning af stamtavler i Indstillinger (løbs-/sundhedsdata, generationer & fotoplacering), fuldbredde Søskende & forbundet Afkomstræ samt rettelser til resultatredigering | [Installer & notes](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
@@ -26,6 +27,22 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 | [**v1.4.0**](#v1-4-0) *(Earlier milestone)* | 2026-12-06 | Offline SQLite storage, native offline map & charts, Ctrl+K search, exact Wright COI, Best Breeders & Season Report PDF | Hurtig offline SQLite-database, offline kort & grafer, Ctrl+K-søgning, præcis COI %, Avlsduer & Sæsonrapport PDF | [Details](#v1-4-0) |
 
 ---
+
+<a id="v1-7-5"></a>
+
+## v1.7.5 — 2026-12-31
+
+📦 [**Download v1.7.5 (`PigeonLoft-Setup.exe`)**](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.5)
+
+### English
+- **Foreign ring shortening for Danish vaccination forms (DdB format):** A new checkbox in **Create vaccination list** (enabled by default when Denmark is selected as your union country, and off by default for other countries) formats foreign ring numbers into the 9-digit DdB union format `CCC-YY-SSSS` — keeping the 3-digit country code, 2-digit birth year, and only the last 4 digits of the serial number (for example `918-07-6732063` → `918-07-2063` and `BEL-20-6032099` → `901-20-2099`). Domestic club rings are never altered, and stored ring numbers in your loft database remain completely untouched.
+- **Selectable ring sorting on vaccination lists:** Choose how pigeons are sorted directly inside **Create vaccination list** (with instant live preview updates) and when reprinting from **Historical vaccination lists**: **Last 4 digits (DdB standard)** *(default — sorts strictly by the last 4 serial digits regardless of club/country prefix or year, including long foreign rings)*, **Full ring ID**, **Birth year (oldest first)**, **Birth year (newest first)**, or **Country and club (domestic clubs first)** *(lists all domestic clubs first in ascending numerical club order, followed by foreign countries in ascending numerical country-code order)*.
+- **Remembered preferences & consistent reprints:** Your chosen sort order and foreign-ring shortening toggle are remembered automatically for future vaccination lists and stored on each vaccination event so PDF reprints match your preferred format.
+
+### Dansk
+- **Forkortelse af udenlandske ringnumre på danske vaccinationsskemaer (DdB-format):** En ny afkrydsningsboks i **Opret vaccinationsliste** (slået til som standard, når Danmark er valgt som landsforbund, og slået fra som standard for øvrige lande) formaterer udenlandske ringnumre til DdB's 9-cifrede format `CCC-ÅÅ-SSSS` — med 3-cifret landekode, 2-cifret årgang og kun de sidste 4 cifre af løbenummeret (for eksempel `918-07-6732063` → `918-07-2063` og `BEL-20-6032099` → `901-20-2099`). Danske klubringe ændres aldrig, og de gemte ringnumre i dit dueslag forbliver helt uændrede.
+- **Valgfri sortering af ringnumre på vaccinationslister:** Vælg rækkefølgen direkte i **Opret vaccinationsliste** (med øjeblikkelig forhåndsvisning) samt ved genudskrivning under **Historiske vaccinationslister**: **Sidste 4 cifre (DdB-standard)** *(standard — sorterer udelukkende efter de sidste 4 cifre af løbenummeret uanset forenings-/landekode og årgang, også for lange udenlandske ringnumre)*, **Fuldt ringnummer**, **Fødselsår (ældste først)**, **Fødselsår (nyeste først)** eller **Land og klub (egne klubber først)** *(viser først alle egne klubber i stigende numerisk foreningsorden og derefter udenlandske lande i stigende numerisk landekodeorden)*.
+- **Huskede indstillinger og ensartet genudskrivning:** Din valgte sortering og indstilling for forkortelse gemmes automatisk til kommende vaccinationslister og på den enkelte vaccinationsbegivenhed, så genudskrivning af PDF giver samme format.
 
 <a id="v1-7-4"></a>
 
@@ -157,7 +174,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.6.5 — 2026-12-18 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.4`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.5`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Line-breeding shading & clickable pedigrees:** Repeated ancestors in a pedigree are automatically highlighted with soft pastel colours, count badges (`[×2]`), and a compact legend. Clicking any ancestor opens its profile directly, and clicking an empty slot opens the pedigree editor.
@@ -179,7 +196,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.5.0 — 2026-12-07 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.4`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.5`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Breeding & clutch lifecycle tracker:** Organize breeding pairs by season and nest box number, auto-detect pairs from youngsters, log rounds (*Eggs laid today*, *Hatched today*), configure Hatch / Ringing / Weaning day offsets in Settings (defaults `18 / 7 / 26`), automatically add calendar reminders, and register squeakers in 1 click with parents pre-filled.
@@ -197,7 +214,7 @@ En oversigt over hvad hver opdatering af **PigeonLoft** ændrer, på **engelsk**
 
 ## v1.4.0 — 2026-12-06 *(Earlier milestone / Tidligere milepæl)*
 
-*Included in [`v1.7.4`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
+*Included in [`v1.7.5`](https://github.com/Joerndm/PigeonLoft-releases/releases/latest) — earlier pre-public milestone.*
 
 ### English
 - **Fast local SQLite storage & Offline Mode:** Upgraded loft storage to local SQLite WAL (`pigeon_loft.db`) with automatic pre-migration backup from JSON, instant `Ctrl+K` full-text search across the entire loft, background snapshot backups, and a dedicated **Offline Mode** toggle guaranteeing zero network calls.
