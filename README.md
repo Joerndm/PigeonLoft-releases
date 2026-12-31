@@ -19,11 +19,11 @@
 
 | Version | Date | Summary | Download / Details |
 | --- | --- | --- | --- |
-| **v1.7.4** *(Latest)* | 2026-12-29 | Protect domestic club rings from foreign prefix renames, add 1-click club/country mismatch cleanup in Data Health, and update Danish club registry to 224 codes from the 2026 overview | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.4) |
+| **v1.7.5** *(Latest)* | 2026-12-31 | Choose vaccination form ring sort order (last 4 digits, full ID, birth year, or domestic clubs & countries) and shorten foreign rings to DdB 9-digit CCC-YY-SSSS format | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.5) |
+| **v1.7.4** | 2026-12-29 | Protect domestic club rings from foreign prefix renames, add 1-click club/country mismatch cleanup in Data Health, and update Danish club registry to 224 codes from the 2026 overview | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.4) |
 | **v1.7.3** | 2026-12-27 | Complete 195-club Danish ring registry (active & closed clubs), official 2026 § 33.1 country code standard (901–920), and interactive Country & Club Codes manager in Settings | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3) |
 | **v1.7.2** | 2026-12-25 | Card-based Single & Multiple registration, reordered Settings, filtered Data Health KPIs & auto-fix, foreign ring prefix standardization, Gen-1 parent pedigree photos & foreign country badges | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
 | **v1.7.1** | 2026-12-22 | Customizable Pedigree settings (race/health columns, generations & photo placement), full-width Siblings & connected Offspring tree, and race result edit/delete fixes | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
-| **v1.7.0** | 2026-12-22 | Offline pedigree OCR scanner (PDF & photos), non-freezing Data Health with inline editing, unallocated pigeons default to In pedigree & tavlet plumage colours | [Release notes & installer](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
 
 See the full English & Danish update history in [**CHANGELOG.md**](CHANGELOG.md).
 <!-- RECENT_UPDATES_EN_END -->
@@ -156,11 +156,11 @@ Both 64-character hashes must match identically. *(The built-in updater in `v1.6
 
 | Version | Dato | Overblik | Hent / Detaljer |
 | --- | --- | --- | --- |
-| **v1.7.4** *(Nyeste)* | 2026-12-29 | Beskytter danske klubringe mod udenlandsk omdøbning, tilføjer 1-kliks oprydning af klub-/land-uoverensstemmelse i Datakvalitetstjek og opdaterer dansk foreningsliste til 224 koder fra 2026-oversigten | [Udgivelsesnoter & installationsfil](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.4) |
+| **v1.7.5** *(Nyeste)* | 2026-12-31 | Valgfri sortering på vaccinationsskemaet (sidste 4 cifre, fuldt ringnummer, fødselsår eller land og klub) samt forkortelse af udenlandske ringnumre til DdB-format (CCC-ÅÅ-SSSS) | [Udgivelsesnoter & installationsfil](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.5) |
+| **v1.7.4** | 2026-12-29 | Beskytter danske klubringe mod udenlandsk omdøbning, tilføjer 1-kliks oprydning af klub-/land-uoverensstemmelse i Datakvalitetstjek og opdaterer dansk foreningsliste til 224 koder fra 2026-oversigten | [Udgivelsesnoter & installationsfil](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.4) |
 | **v1.7.3** | 2026-12-27 | Komplet dansk foreningsregister med 195 klubber (aktive og nedlagte), officiel 2026-standard for landekoder (§ 33.1, 901–920) og interaktiv styring af lande- og klubkoder i Indstillinger | [Udgivelsesnoter & installationsfil](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.3) |
 | **v1.7.2** | 2026-12-25 | Kortbaseret Enkelt-/Flere-registrering, ny rækkefølge i Indstillinger, filtrerede tal i Datakvalitetstjek, standardisering af udenlandske ringe, forældrefotos i 1. gen. & landekode på stamtavler | [Udgivelsesnoter & installationsfil](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.2) |
 | **v1.7.1** | 2026-12-22 | Tilpasning af stamtavler i Indstillinger (løbs-/sundhedsdata, generationer & fotoplacering), fuldbredde Søskende & forbundet Afkomstræ samt rettelser til resultatredigering | [Udgivelsesnoter & installationsfil](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.1) |
-| **v1.7.0** | 2026-12-22 | Offline stamtavle-OCR (PDF & billeder), datakvalitetstjek uden frys med direkte redigering, duer uden dueslag som I stamtavle & tavlet-farver | [Udgivelsesnoter & installationsfil](https://github.com/Joerndm/PigeonLoft-releases/releases/tag/v1.7.0) |
 
 Se hele opdateringsoversigten på dansk og engelsk i [**CHANGELOG.md**](CHANGELOG.md).
 <!-- RECENT_UPDATES_DA_END -->
